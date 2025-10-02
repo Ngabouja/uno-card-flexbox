@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	height: 100vh;
+}
+
+main {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 50px;
+}
+
+.main1 {
+	background-color: #ff5757;
+	height: 60%;
+	padding: 20px;
+	border-radius: 12px;
+	width: 38vw;
+	width: 19vw;
+}
+
+.main2 {
+	background-color: #333333;
+	height: 60%;
+	padding: 20px;
+	border-radius: 12px;
+	width: 38vw;
+	width: 38vh;
+}
+
+hr {
+	background-color: #ffffff;
+	border-radius: 4px;
+	height:1vh;
+}
+.petit {
+	width: 4vw;
+}
+
+.grand2 {
+    width: 7vw;
+}
+
+.flex-end {
+	display: flex;
+	align-items: flex-end;
+	flex-direction: column;
+}
+
+.color,
+.color1 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 70%;
+	flex-direction: column;
+}
+.color1 {
+	height: 60%;
+}
+
+.red {
+	height: 10vh;
+	width: 5vw;
+	background-color: #ff5757;
+	border-top-left-radius: 12px;
+}
+
+.blue {
+	height: 10vh;
+	width: 5vw;
+	background-color: #35aaf2;
+	border-top-right-radius: 12px;
+}
+
+.jaune {
+	height: 10vh;
+	width: 5vw;
+	background-color: #ffea00;
+	border-bottom-left-radius: 12px;
+}
+
+.vert {
+	height: 10vh;
+	width: 5vw;
+	background-color: #86fc3d;
+	border-bottom-right-radius: 12px;
+}
+
+p {
+	color: #ffff;
+	font-size: 64px;
+	font-weight: 400;
+	font-family: "Inter";
+}
+
+.grand {
+	font-size: 156px;
+}
+
+.row {
+	display: flex;
+	flex-direction: row;
+}
+
+.p1 {
+	margin-left: 14px;
+}
+
+.p2 {
+	margin-right: 14px;
+}
